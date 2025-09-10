@@ -13,7 +13,7 @@ config = {
     "commentRange": [0, 12],
     "generationApi": "http://localhost:11434/api/generate",
     "generationModel": "mistral",
-    "mongoUri": "mongodb+srv://social-app:JgFJRiQss8bOKaai@cluster0.fnquk.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
+    "mongoUri": "" //URI di mongoDB
 }
 
 def generate_text(prompt, max_tokens=100):
